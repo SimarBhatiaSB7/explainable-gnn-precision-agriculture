@@ -1,0 +1,78 @@
+CROP-TYPE GNN RESULTS
+======================================================================
+Nodes: 3867 | Features: 35 | Classes: 12
+Split mode: group | Train/Val/Test: 2710/622/535
+  train locations: [1, 2, 4, 6, 7, 8, 10, 11, 12, 13, 14, 15]
+  val locations: [5]
+  test locations: [0, 3, 9]
+Feature graph (all features, k=5): {'edges': 32664, 'label_homophily': 0.383, 'same_location': 0.992, 'cross_split': 0.005}
+Soil graph (soil features only, k=5): {'edges': 32304, 'label_homophily': 0.313, 'same_location': 0.304, 'cross_split': 0.38}
+Class-weighted loss: True | Hyperparameter search: True | seeds=[42, 43, 44, 45, 46]
+Best hyperparameters (validation macro-F1):
+  MLP: {'hidden': 64, 'dropout': 0.3, 'lr': 0.01, 'weight_decay': 0.0005}
+  GCN: {'hidden': 32, 'dropout': 0.5, 'lr': 0.01, 'weight_decay': 0.0005}
+  GCN (soil graph): {'hidden': 64, 'dropout': 0.3, 'lr': 0.01, 'weight_decay': 0.0005}
+Setup: transductive (all nodes and edges visible in training; val/test labels withheld).
+
+TEST METRICS (mean ± std over 5 seeds)
+----------------------------------------------------------------------
+                         accuracy         macro_f1      weighted_f1
+model                                                              
+Majority             0.3308 ± 0.0     0.0414 ± 0.0     0.1645 ± 0.0
+Random Forest     0.3716 ± 0.0163  0.1499 ± 0.0229  0.3421 ± 0.0122
+MLP               0.2411 ± 0.0534  0.0883 ± 0.0239   0.225 ± 0.0535
+GCN               0.2789 ± 0.0466   0.1056 ± 0.014  0.2547 ± 0.0394
+GCN (soil graph)  0.3204 ± 0.0281  0.1225 ± 0.0143  0.2989 ± 0.0141
+
+Best GNN variant by mean test macro-F1: GCN (soil graph)
+
+GCN (soil graph) per-class report (seed 42; best epoch 56, val macro-F1 0.1173)
+----------------------------------------------------------------------
+              precision    recall  f1-score   support
+
+      Barley       0.07      0.04      0.05        52
+        Bean       0.14      0.21      0.16        24
+     Dagussa       0.00      0.00      0.00         4
+      Fallow       0.00      0.00      0.00         1
+       Maize       0.44      0.48      0.46       130
+  Niger seed       0.00      0.00      0.00         9
+         Pea       0.00      0.00      0.00         3
+      Potato       0.00      0.00      0.00         4
+  Red Pepper       0.00      0.00      0.00        17
+     Sorghum       0.33      0.32      0.32        19
+        Teff       0.40      0.50      0.45       177
+       Wheat       0.06      0.02      0.03        95
+
+    accuracy                           0.31       535
+   macro avg       0.12      0.13      0.12       535
+weighted avg       0.28      0.31      0.29       535
+
+Random Forest per-class report (seed 42)
+----------------------------------------------------------------------
+              precision    recall  f1-score   support
+
+      Barley       0.00      0.00      0.00        52
+        Bean       0.16      0.54      0.24        24
+     Dagussa       0.00      0.00      0.00         4
+      Fallow       0.00      0.00      0.00         1
+       Maize       0.56      0.52      0.54       130
+  Niger seed       0.00      0.00      0.00         9
+         Pea       0.00      0.00      0.00         3
+      Potato       0.00      0.00      0.00         4
+  Red Pepper       0.00      0.00      0.00        17
+     Sorghum       0.25      0.21      0.23        19
+        Teff       0.43      0.54      0.48       177
+       Wheat       0.17      0.16      0.16        95
+
+    accuracy                           0.36       535
+   macro avg       0.13      0.16      0.14       535
+weighted avg       0.33      0.36      0.34       535
+
+NOTES
+----------------------------------------------------------------------
+Graphs are feature-space kNN (no coordinates in the source data), not geographic.
+Only 16 locations exist; climate features are constant within a location.
+Validation is a single location, so hyperparameter selection is noisy.
+Classes with test support below 5 give unreliable per-class F1.
+Crop classification is not agronomic optimality.
+Dataset: Mendeley Data DOI 10.17632/8v757rr4st.1 (CC BY-NC-ND 4.0).
