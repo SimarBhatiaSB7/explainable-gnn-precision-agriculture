@@ -1,0 +1,36 @@
+column,group,unit,description,type
+Ph,soil,UNVERIFIED - check Mendeley page,soil property (ATA),numeric
+K,soil,UNVERIFIED - check Mendeley page,soil property (ATA),numeric
+P,soil,UNVERIFIED - check Mendeley page,soil property (ATA),numeric
+N,soil,UNVERIFIED - check Mendeley page,soil property (ATA),numeric
+Zn,soil,UNVERIFIED - check Mendeley page,soil property (ATA),numeric
+S,soil,UNVERIFIED - check Mendeley page,soil property (ATA),numeric
+QV2M-W,climate (NASA POWER),g/kg (NASA POWER default; confirm),"specific humidity at 2 m, winter mean",numeric
+QV2M-Sp,climate (NASA POWER),g/kg (NASA POWER default; confirm),"specific humidity at 2 m, spring mean",numeric
+QV2M-Su,climate (NASA POWER),g/kg (NASA POWER default; confirm),"specific humidity at 2 m, summer mean",numeric
+QV2M-Au,climate (NASA POWER),g/kg (NASA POWER default; confirm),"specific humidity at 2 m, autumn mean",numeric
+T2M_MAX-W,climate (NASA POWER),deg C (NASA POWER default; confirm),"max air temperature at 2 m, winter mean",numeric
+T2M_MAX-Sp,climate (NASA POWER),deg C (NASA POWER default; confirm),"max air temperature at 2 m, spring mean",numeric
+T2M_MAX-Su,climate (NASA POWER),deg C (NASA POWER default; confirm),"max air temperature at 2 m, summer mean",numeric
+T2M_MAX-Au,climate (NASA POWER),deg C (NASA POWER default; confirm),"max air temperature at 2 m, autumn mean",numeric
+T2M_MIN-W,climate (NASA POWER),deg C (NASA POWER default; confirm),"min air temperature at 2 m, winter mean",numeric
+T2M_MIN-Sp,climate (NASA POWER),deg C (NASA POWER default; confirm),"min air temperature at 2 m, spring mean",numeric
+T2M_MIN-Su,climate (NASA POWER),deg C (NASA POWER default; confirm),"min air temperature at 2 m, summer mean",numeric
+T2M_MIN-Au,climate (NASA POWER),deg C (NASA POWER default; confirm),"min air temperature at 2 m, autumn mean",numeric
+PRECTOTCORR-W,climate (NASA POWER),mm/day (NASA POWER default; confirm),"bias-corrected precipitation, winter mean",numeric
+PRECTOTCORR-Sp,climate (NASA POWER),mm/day (NASA POWER default; confirm),"bias-corrected precipitation, spring mean",numeric
+PRECTOTCORR-Su,climate (NASA POWER),mm/day (NASA POWER default; confirm),"bias-corrected precipitation, summer mean",numeric
+PRECTOTCORR-Au,climate (NASA POWER),mm/day (NASA POWER default; confirm),"bias-corrected precipitation, autumn mean",numeric
+WD10M,climate (NASA POWER),degrees (NASA POWER default; confirm),wind direction at 10 m,numeric
+GWETTOP,climate (NASA POWER),fraction 0-1 (NASA POWER default; confirm),surface soil wetness,numeric
+CLOUD_AMT,climate (NASA POWER),% (NASA POWER default; confirm),cloud amount,numeric
+WS2M_RANGE,climate (NASA POWER),m/s (NASA POWER default; confirm),wind speed range at 2 m,numeric
+PS,climate (NASA POWER),kPa (NASA POWER default; confirm),surface pressure,numeric
+soilcolor_black,soil colour,0/1,one-hot of normalised soil colour,binary
+soilcolor_brown,soil colour,0/1,one-hot of normalised soil colour,binary
+soilcolor_dark brown,soil colour,0/1,one-hot of normalised soil colour,binary
+soilcolor_dark gray,soil colour,0/1,one-hot of normalised soil colour,binary
+soilcolor_gray,soil colour,0/1,one-hot of normalised soil colour,binary
+soilcolor_other,soil colour,0/1,one-hot of normalised soil colour,binary
+soilcolor_red,soil colour,0/1,one-hot of normalised soil colour,binary
+soilcolor_reddish brown,soil colour,0/1,one-hot of normalised soil colour,binary
