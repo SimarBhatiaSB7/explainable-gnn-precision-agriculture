@@ -15,6 +15,23 @@ Rather than assuming graph superiority, the study enforces pre-specified statist
 
 ---
 
+## Dataset & Provenance
+
+* **Dataset Link (Mendeley Data):** [Crop Recommendation using Soil Properties and Weather Prediction Dataset (Version 1)](https://data.mendeley.com/datasets/8v757rr4st)
+* **Persistent DOI:** [`https://doi.org/10.17632/8v757rr4st.1`](https://doi.org/10.17632/8v757rr4st.1)
+* **License:** Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (`CC BY-NC-ND 4.0`)
+* **Dimensions:** `3,867` rows, `28` input features, `12` crop/land-use classes (`Barley`, `Bean`, `Dagussa`, `Fallow`, `Maize`, `Niger seed`, `Pea`, `Potato`, `Red Pepper`, `Sorghum`, `Teff`, `Wheat`).
+* **Integrity Checksum (SHA-256):** `blab02458ab1d3862189d58721c537fa66f15b8ac7ddf590a3c9a92a32695878`
+* **Feature Groups:**
+  * **Soil (7):** `Soilcolor` (normalized to 9 lexical categories), `Ph`, `K`, `P`, `N`, `Zn`, `S`
+  * **Seasonal Climate (16):** `QV2M`, `T2M_MAX`, `T2M_MIN`, `PRECTOTCORR` across Winter (`W`), Spring (`Sp`), Summer (`Su`), and Autumn (`Au`)
+  * **Other Climate (5):** `WD10M`, `GWETTOP`, `CLOUD_AMT`, `WS2M_RANGE`, `PS`
+* **Environmental Grouping:** 16 exact climate-signature groups (sizes 8–693) and 8 frozen climate-cluster groups.
+
+> **Data Setup:** Per the dataset provenance protocol and `CC BY-NC-ND 4.0` license, the raw CSV (`data/crops.csv`) is excluded from this repository via `.gitignore`. Download the dataset directly from [Mendeley Data](https://data.mendeley.com/datasets/8v757rr4st) and place it at `data/crops.csv` before running the scripts.
+
+---
+
 ## Repository Structure
 
 ```text
