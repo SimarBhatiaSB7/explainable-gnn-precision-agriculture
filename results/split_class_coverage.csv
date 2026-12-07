@@ -1,0 +1,433 @@
+protocol,fold,role,label,count
+exact,0,train,Barley,282
+exact,0,train,Bean,127
+exact,0,train,Dagussa,15
+exact,0,train,Fallow,10
+exact,0,train,Maize,283
+exact,0,train,Niger seed,31
+exact,0,train,Pea,25
+exact,0,train,Potato,19
+exact,0,train,Red Pepper,26
+exact,0,train,Sorghum,43
+exact,0,train,Teff,553
+exact,0,train,Wheat,383
+exact,0,val,Barley,59
+exact,0,val,Bean,53
+exact,0,val,Dagussa,50
+exact,0,val,Fallow,5
+exact,0,val,Maize,332
+exact,0,val,Niger seed,24
+exact,0,val,Pea,31
+exact,0,val,Potato,3
+exact,0,val,Red Pepper,3
+exact,0,val,Sorghum,17
+exact,0,val,Teff,453
+exact,0,val,Wheat,77
+exact,0,test,Barley,162
+exact,0,test,Bean,73
+exact,0,test,Dagussa,6
+exact,0,test,Fallow,11
+exact,0,test,Maize,117
+exact,0,test,Niger seed,9
+exact,0,test,Pea,38
+exact,0,test,Potato,26
+exact,0,test,Red Pepper,0
+exact,0,test,Sorghum,12
+exact,0,test,Teff,254
+exact,0,test,Wheat,255
+random,0,train,Barley,234
+random,0,train,Bean,118
+random,0,train,Dagussa,33
+random,0,train,Fallow,12
+random,0,train,Maize,340
+random,0,train,Niger seed,30
+random,0,train,Pea,44
+random,0,train,Potato,22
+random,0,train,Red Pepper,13
+random,0,train,Sorghum,33
+random,0,train,Teff,586
+random,0,train,Wheat,332
+random,0,val,Barley,144
+random,0,val,Bean,72
+random,0,val,Dagussa,20
+random,0,val,Fallow,7
+random,0,val,Maize,210
+random,0,val,Niger seed,18
+random,0,val,Pea,27
+random,0,val,Potato,14
+random,0,val,Red Pepper,9
+random,0,val,Sorghum,21
+random,0,val,Teff,360
+random,0,val,Wheat,205
+random,0,test,Barley,125
+random,0,test,Bean,63
+random,0,test,Dagussa,18
+random,0,test,Fallow,7
+random,0,test,Maize,182
+random,0,test,Niger seed,16
+random,0,test,Pea,23
+random,0,test,Potato,12
+random,0,test,Red Pepper,7
+random,0,test,Sorghum,18
+random,0,test,Teff,314
+random,0,test,Wheat,178
+exact,1,train,Barley,261
+exact,1,train,Bean,163
+exact,1,train,Dagussa,33
+exact,1,train,Fallow,20
+exact,1,train,Maize,267
+exact,1,train,Niger seed,30
+exact,1,train,Pea,68
+exact,1,train,Potato,34
+exact,1,train,Red Pepper,1
+exact,1,train,Sorghum,47
+exact,1,train,Teff,895
+exact,1,train,Wheat,440
+exact,1,val,Barley,17
+exact,1,val,Bean,10
+exact,1,val,Dagussa,37
+exact,1,val,Fallow,0
+exact,1,val,Maize,345
+exact,1,val,Niger seed,16
+exact,1,val,Pea,8
+exact,1,val,Potato,2
+exact,1,val,Red Pepper,19
+exact,1,val,Sorghum,13
+exact,1,val,Teff,129
+exact,1,val,Wheat,33
+exact,1,test,Barley,225
+exact,1,test,Bean,80
+exact,1,test,Dagussa,1
+exact,1,test,Fallow,6
+exact,1,test,Maize,120
+exact,1,test,Niger seed,18
+exact,1,test,Pea,18
+exact,1,test,Potato,12
+exact,1,test,Red Pepper,9
+exact,1,test,Sorghum,12
+exact,1,test,Teff,236
+exact,1,test,Wheat,242
+random,1,train,Barley,294
+random,1,train,Bean,148
+random,1,train,Dagussa,41
+random,1,train,Fallow,15
+random,1,train,Maize,428
+random,1,train,Niger seed,37
+random,1,train,Pea,55
+random,1,train,Potato,28
+random,1,train,Red Pepper,17
+random,1,train,Sorghum,42
+random,1,train,Teff,736
+random,1,train,Wheat,418
+random,1,val,Barley,82
+random,1,val,Bean,41
+random,1,val,Dagussa,12
+random,1,val,Fallow,4
+random,1,val,Maize,119
+random,1,val,Niger seed,10
+random,1,val,Pea,15
+random,1,val,Potato,8
+random,1,val,Red Pepper,5
+random,1,val,Sorghum,12
+random,1,val,Teff,205
+random,1,val,Wheat,116
+random,1,test,Barley,127
+random,1,test,Bean,64
+random,1,test,Dagussa,18
+random,1,test,Fallow,7
+random,1,test,Maize,185
+random,1,test,Niger seed,17
+random,1,test,Pea,24
+random,1,test,Potato,12
+random,1,test,Red Pepper,7
+random,1,test,Sorghum,18
+random,1,test,Teff,319
+random,1,test,Wheat,181
+exact,2,train,Barley,347
+exact,2,train,Bean,127
+exact,2,train,Dagussa,71
+exact,2,train,Fallow,18
+exact,2,train,Maize,671
+exact,2,train,Niger seed,53
+exact,2,train,Pea,74
+exact,2,train,Potato,43
+exact,2,train,Red Pepper,29
+exact,2,train,Sorghum,36
+exact,2,train,Teff,742
+exact,2,train,Wheat,435
+exact,2,val,Barley,68
+exact,2,val,Bean,42
+exact,2,val,Dagussa,0
+exact,2,val,Fallow,0
+exact,2,val,Maize,14
+exact,2,val,Niger seed,0
+exact,2,val,Pea,4
+exact,2,val,Potato,0
+exact,2,val,Red Pepper,0
+exact,2,val,Sorghum,2
+exact,2,val,Teff,17
+exact,2,val,Wheat,123
+exact,2,test,Barley,88
+exact,2,test,Bean,84
+exact,2,test,Dagussa,0
+exact,2,test,Fallow,8
+exact,2,test,Maize,47
+exact,2,test,Niger seed,11
+exact,2,test,Pea,16
+exact,2,test,Potato,5
+exact,2,test,Red Pepper,0
+exact,2,test,Sorghum,34
+exact,2,test,Teff,501
+exact,2,test,Wheat,157
+random,2,train,Barley,344
+random,2,train,Bean,173
+random,2,train,Dagussa,49
+random,2,train,Fallow,18
+random,2,train,Maize,501
+random,2,train,Niger seed,44
+random,2,train,Pea,64
+random,2,train,Potato,33
+random,2,train,Red Pepper,20
+random,2,train,Sorghum,49
+random,2,train,Teff,862
+random,2,train,Wheat,489
+random,2,val,Barley,35
+random,2,val,Bean,18
+random,2,val,Dagussa,5
+random,2,val,Fallow,2
+random,2,val,Maize,51
+random,2,val,Niger seed,4
+random,2,val,Pea,7
+random,2,val,Potato,3
+random,2,val,Red Pepper,2
+random,2,val,Sorghum,5
+random,2,val,Teff,88
+random,2,val,Wheat,50
+random,2,test,Barley,124
+random,2,test,Bean,62
+random,2,test,Dagussa,17
+random,2,test,Fallow,6
+random,2,test,Maize,180
+random,2,test,Niger seed,16
+random,2,test,Pea,23
+random,2,test,Potato,12
+random,2,test,Red Pepper,7
+random,2,test,Sorghum,18
+random,2,test,Teff,310
+random,2,test,Wheat,176
+exact,3,train,Barley,259
+exact,3,train,Bean,167
+exact,3,train,Dagussa,1
+exact,3,train,Fallow,14
+exact,3,train,Maize,181
+exact,3,train,Niger seed,29
+exact,3,train,Pea,38
+exact,3,train,Potato,17
+exact,3,train,Red Pepper,9
+exact,3,train,Sorghum,48
+exact,3,train,Teff,754
+exact,3,train,Wheat,401
+exact,3,val,Barley,216
+exact,3,val,Bean,70
+exact,3,val,Dagussa,6
+exact,3,val,Fallow,11
+exact,3,val,Maize,103
+exact,3,val,Niger seed,9
+exact,3,val,Pea,34
+exact,3,val,Potato,26
+exact,3,val,Red Pepper,0
+exact,3,val,Sorghum,10
+exact,3,val,Teff,237
+exact,3,val,Wheat,253
+exact,3,test,Barley,28
+exact,3,test,Bean,16
+exact,3,test,Dagussa,64
+exact,3,test,Fallow,1
+exact,3,test,Maize,448
+exact,3,test,Niger seed,26
+exact,3,test,Pea,22
+exact,3,test,Potato,5
+exact,3,test,Red Pepper,20
+exact,3,test,Sorghum,14
+exact,3,test,Teff,269
+exact,3,test,Wheat,61
+random,3,train,Barley,249
+random,3,train,Bean,125
+random,3,train,Dagussa,35
+random,3,train,Fallow,13
+random,3,train,Maize,363
+random,3,train,Niger seed,32
+random,3,train,Pea,47
+random,3,train,Potato,24
+random,3,train,Red Pepper,14
+random,3,train,Sorghum,36
+random,3,train,Teff,625
+random,3,train,Wheat,355
+random,3,val,Barley,127
+random,3,val,Bean,64
+random,3,val,Dagussa,18
+random,3,val,Fallow,6
+random,3,val,Maize,185
+random,3,val,Niger seed,16
+random,3,val,Pea,24
+random,3,val,Potato,12
+random,3,val,Red Pepper,7
+random,3,val,Sorghum,18
+random,3,val,Teff,318
+random,3,val,Wheat,180
+random,3,test,Barley,127
+random,3,test,Bean,64
+random,3,test,Dagussa,18
+random,3,test,Fallow,7
+random,3,test,Maize,184
+random,3,test,Niger seed,16
+random,3,test,Pea,23
+random,3,test,Potato,12
+random,3,test,Red Pepper,8
+random,3,test,Sorghum,18
+random,3,test,Teff,317
+random,3,test,Wheat,180
+cluster,0,train,Barley,215
+cluster,0,train,Bean,102
+cluster,0,train,Dagussa,54
+cluster,0,train,Fallow,2
+cluster,0,train,Maize,447
+cluster,0,train,Niger seed,24
+cluster,0,train,Pea,28
+cluster,0,train,Potato,2
+cluster,0,train,Red Pepper,20
+cluster,0,train,Sorghum,22
+cluster,0,train,Teff,390
+cluster,0,train,Wheat,215
+cluster,0,val,Barley,73
+cluster,0,val,Bean,76
+cluster,0,val,Dagussa,0
+cluster,0,val,Fallow,7
+cluster,0,val,Maize,43
+cluster,0,val,Niger seed,10
+cluster,0,val,Pea,23
+cluster,0,val,Potato,5
+cluster,0,val,Red Pepper,0
+cluster,0,val,Sorghum,25
+cluster,0,val,Teff,438
+cluster,0,val,Wheat,170
+cluster,0,test,Barley,215
+cluster,0,test,Bean,75
+cluster,0,test,Dagussa,17
+cluster,0,test,Fallow,17
+cluster,0,test,Maize,242
+cluster,0,test,Niger seed,30
+cluster,0,test,Pea,43
+cluster,0,test,Potato,41
+cluster,0,test,Red Pepper,9
+cluster,0,test,Sorghum,25
+cluster,0,test,Teff,432
+cluster,0,test,Wheat,330
+cluster,1,train,Barley,354
+cluster,1,train,Bean,146
+cluster,1,train,Dagussa,67
+cluster,1,train,Fallow,20
+cluster,1,train,Maize,583
+cluster,1,train,Niger seed,51
+cluster,1,train,Pea,79
+cluster,1,train,Potato,41
+cluster,1,train,Red Pepper,12
+cluster,1,train,Sorghum,41
+cluster,1,train,Teff,836
+cluster,1,train,Wheat,470
+cluster,1,val,Barley,79
+cluster,1,val,Bean,41
+cluster,1,val,Dagussa,4
+cluster,1,val,Fallow,0
+cluster,1,val,Maize,111
+cluster,1,val,Niger seed,3
+cluster,1,val,Pea,2
+cluster,1,val,Potato,2
+cluster,1,val,Red Pepper,17
+cluster,1,val,Sorghum,6
+cluster,1,val,Teff,45
+cluster,1,val,Wheat,108
+cluster,1,test,Barley,70
+cluster,1,test,Bean,66
+cluster,1,test,Dagussa,0
+cluster,1,test,Fallow,6
+cluster,1,test,Maize,38
+cluster,1,test,Niger seed,10
+cluster,1,test,Pea,13
+cluster,1,test,Potato,5
+cluster,1,test,Red Pepper,0
+cluster,1,test,Sorghum,25
+cluster,1,test,Teff,379
+cluster,1,test,Wheat,137
+cluster,2,train,Barley,341
+cluster,2,train,Bean,138
+cluster,2,train,Dagussa,17
+cluster,2,train,Fallow,20
+cluster,2,train,Maize,270
+cluster,2,train,Niger seed,31
+cluster,2,train,Pea,60
+cluster,2,train,Potato,41
+cluster,2,train,Red Pepper,9
+cluster,2,train,Sorghum,36
+cluster,2,train,Teff,630
+cluster,2,train,Wheat,462
+cluster,2,val,Barley,81
+cluster,2,val,Bean,69
+cluster,2,val,Dagussa,4
+cluster,2,val,Fallow,6
+cluster,2,val,Maize,149
+cluster,2,val,Niger seed,13
+cluster,2,val,Pea,15
+cluster,2,val,Potato,7
+cluster,2,val,Red Pepper,17
+cluster,2,val,Sorghum,31
+cluster,2,val,Teff,424
+cluster,2,val,Wheat,164
+cluster,2,test,Barley,81
+cluster,2,test,Bean,46
+cluster,2,test,Dagussa,50
+cluster,2,test,Fallow,0
+cluster,2,test,Maize,313
+cluster,2,test,Niger seed,20
+cluster,2,test,Pea,19
+cluster,2,test,Potato,0
+cluster,2,test,Red Pepper,3
+cluster,2,test,Sorghum,5
+cluster,2,test,Teff,206
+cluster,2,test,Wheat,89
+cluster,3,train,Barley,353
+cluster,3,train,Bean,179
+cluster,3,train,Dagussa,17
+cluster,3,train,Fallow,23
+cluster,3,train,Maize,280
+cluster,3,train,Niger seed,40
+cluster,3,train,Pea,56
+cluster,3,train,Potato,46
+cluster,3,train,Red Pepper,9
+cluster,3,train,Sorghum,50
+cluster,3,train,Teff,811
+cluster,3,train,Wheat,548
+cluster,3,val,Barley,13
+cluster,3,val,Bean,8
+cluster,3,val,Dagussa,50
+cluster,3,val,Fallow,0
+cluster,3,val,Maize,313
+cluster,3,val,Niger seed,20
+cluster,3,val,Pea,19
+cluster,3,val,Potato,0
+cluster,3,val,Red Pepper,3
+cluster,3,val,Sorghum,5
+cluster,3,val,Teff,206
+cluster,3,val,Wheat,8
+cluster,3,test,Barley,137
+cluster,3,test,Bean,66
+cluster,3,test,Dagussa,4
+cluster,3,test,Fallow,3
+cluster,3,test,Maize,139
+cluster,3,test,Niger seed,4
+cluster,3,test,Pea,19
+cluster,3,test,Potato,2
+cluster,3,test,Red Pepper,17
+cluster,3,test,Sorghum,17
+cluster,3,test,Teff,243
+cluster,3,test,Wheat,159

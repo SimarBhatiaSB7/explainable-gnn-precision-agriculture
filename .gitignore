@@ -1,0 +1,28 @@
+cat << 'EOF' > .gitignore
+# Virtual environment
+.venv/
+venv/
+
+# Python caches & testing artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw & processed datasets (per paper provenance protocol)
+data/crops.csv
+data/processed/
+Crop Recommendation*.csv
+
+# Local archives & OS files
+*.zip
+*.tar.gz
+Soil_Crop_Project_Sourc*
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment below if you do NOT want large generated result folders pushed
+# results/
+# results_v2/
+EOF

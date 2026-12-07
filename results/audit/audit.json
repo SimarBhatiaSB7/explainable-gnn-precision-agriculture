@@ -1,0 +1,109 @@
+{
+  "rows": 3867,
+  "columns": 29,
+  "classes": [
+    "Barley",
+    "Bean",
+    "Dagussa",
+    "Fallow",
+    "Maize",
+    "Niger seed",
+    "Pea",
+    "Potato",
+    "Red Pepper",
+    "Sorghum",
+    "Teff",
+    "Wheat"
+  ],
+  "class_counts": {
+    "Teff": 1260,
+    "Maize": 732,
+    "Wheat": 715,
+    "Barley": 503,
+    "Bean": 253,
+    "Pea": 94,
+    "Sorghum": 72,
+    "Dagussa": 71,
+    "Niger seed": 64,
+    "Potato": 48,
+    "Red Pepper": 29,
+    "Fallow": 26
+  },
+  "missing": 0,
+  "duplicates": 0,
+  "raw_colours": 45,
+  "normalized_colours": 9,
+  "groups": {
+    "exact": {
+      "groups": 16,
+      "sizes": {
+        "0": 236,
+        "1": 287,
+        "2": 187,
+        "3": 37,
+        "4": 8,
+        "5": 462,
+        "6": 46,
+        "7": 17,
+        "8": 177,
+        "9": 292,
+        "10": 353,
+        "11": 693,
+        "12": 98,
+        "13": 622,
+        "14": 121,
+        "15": 231
+      },
+      "class_group_support": {
+        "Barley": 13,
+        "Bean": 14,
+        "Dagussa": 6,
+        "Fallow": 7,
+        "Maize": 12,
+        "Niger seed": 9,
+        "Pea": 11,
+        "Potato": 6,
+        "Red Pepper": 4,
+        "Sorghum": 11,
+        "Teff": 11,
+        "Wheat": 14
+      }
+    },
+    "cluster": {
+      "groups": 8,
+      "sizes": {
+        "0": 187,
+        "1": 645,
+        "2": 236,
+        "3": 222,
+        "4": 1476,
+        "5": 231,
+        "6": 121,
+        "7": 749
+      },
+      "class_group_support": {
+        "Barley": 8,
+        "Bean": 8,
+        "Dagussa": 3,
+        "Fallow": 4,
+        "Maize": 6,
+        "Niger seed": 5,
+        "Pea": 6,
+        "Potato": 3,
+        "Red Pepper": 3,
+        "Sorghum": 5,
+        "Teff": 6,
+        "Wheat": 8
+      }
+    }
+  },
+  "status": "PROCEED_WITH_LIMITATIONS",
+  "sha256": "b1ab02458ab1d3862189d58721c537fa66f15b8ac7ddf590a3c9a92a32695878",
+  "limitations": [
+    "No coordinates, site identifiers, dates, yield, management outcomes or unit metadata in the supplied CSV.",
+    "Climate signatures are environmental proxies, not verified sites.",
+    "Fallow remains an undefined recorded label.",
+    "Clustering uses all unique unlabeled signatures to define evaluation groups.",
+    "Temporal forecast availability and provenance require author confirmation."
+  ]
+}

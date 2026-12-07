@@ -1,0 +1,1 @@
+PASS: 216 selected fits; fixed splits; 72 seed-42 searches; validation-only candidate selection; repeated configurations; valid probabilities; explicit abstention; saved-model replay.

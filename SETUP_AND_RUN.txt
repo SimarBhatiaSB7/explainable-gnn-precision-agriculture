@@ -1,0 +1,45 @@
+SOIL CROP PROJECT LITE
+
+This package runs the improved saved models without retraining.
+
+1. Install Python 3.12 on the receiving computer.
+2. Extract this ZIP and open PowerShell in the extracted folder.
+3. Run:
+
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+4. Predict with the residual GATv2 used in the demo:
+
+   .\.venv\Scripts\python.exe predict_revision.py --model results_v2/runs/exact_0/ResidualGATv2_42/model.joblib --input examples/prediction_input.csv --output output/v2/gat_predictions.csv --explain
+
+   Alternatively, run .\Run_Improved_Project.ps1 after setup.
+
+5. Results are written to output/v2/gat_predictions.csv.
+   Replace --input with another CSV using the same 28 feature columns.
+   Input label is not required. Preprocessing is automatic.
+
+The default predict_revision.py model is the separately validation-selected
+PlainGATv2 bundle. The command above explicitly selects ResidualGATv2.
+
+No training is required. Installing dependencies requires internet access and
+may download large libraries even though this ZIP is small. Do not send or
+reuse someone else's .venv; create it on the receiving computer.
+
+The labels are recorded crop labels, not validated planting advice. A False
+acceptance flag is expected when validation evidence is inadequate.
+
+Data attribution for the unchanged example rows:
+Sltanu Alemu (2024), Crop Recommendation using Soil Properties and Weather
+Prediction Dataset, Mendeley Data, version 1.
+https://doi.org/10.17632/8v757rr4st.1
+Repository licence: CC BY-NC-ND 4.0.
+
+RESEARCH SOURCE EDITION
+This edition additionally includes the unchanged full CSV, training code,
+tests, fixed splits and summary metrics. The original data attribution and
+licence apply to the full CSV as well. It excludes full experiment archives
+and most checkpoints. Re-run run_revision.py to generate all V2 experiments,
+then analyze_revision.py for revised analysis. Run run.py first to regenerate
+the V1 experiment artifacts needed for full paired V1/V2 analysis.
+The original audit gate and known data limitations remain documented.

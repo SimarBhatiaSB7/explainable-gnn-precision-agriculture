@@ -1,0 +1,6 @@
+{
+  "model": "PlainGATv2",
+  "source": "results_v2\\runs\\exact_0\\PlainGATv2_42",
+  "validation_macro_f1": 0.15338614564053177,
+  "selection": "Best validation macro-F1 across families in exact fold 0 seed 42. No test score used. Fold model, not all-data model."
+}

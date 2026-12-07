@@ -1,0 +1,18 @@
+{
+  "data": "data/crops.csv",
+  "output": "results",
+  "folds": 4,
+  "cluster_groups": 8,
+  "seeds": [42, 43, 44],
+  "split_seed": 20261022,
+  "epochs": 100,
+  "patience": 15,
+  "hidden": 32,
+  "trials": 2,
+  "bootstrap_repetitions": 2000,
+  "minimum_practical_gain": 0.01,
+  "explanation_samples_per_fold": 6,
+  "explanation_replacements": 12,
+  "primary_graph": "GAT_combined",
+  "primary_comparator": "HistGB"
+}
